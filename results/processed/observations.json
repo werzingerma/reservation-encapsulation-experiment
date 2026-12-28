@@ -325,5 +325,77 @@
         "12B"
       ]
     }
+  },
+  "E05": {
+    "clean": {
+      "counts": null,
+      "contract": null,
+      "model": null
+    },
+    "wrong_seat": {
+      "counts": null,
+      "contract": "exact pair expected",
+      "model": {
+        "failure": "incorrect occupancy",
+        "trace": [
+          "book 12A"
+        ]
+      }
+    },
+    "lost_booking": {
+      "counts": "two seats expected",
+      "contract": "exact pair expected",
+      "model": {
+        "failure": "incorrect occupancy",
+        "trace": [
+          "book 12A",
+          "book 12B"
+        ]
+      }
+    },
+    "duplicate": {
+      "counts": null,
+      "contract": "duplicate must fail",
+      "model": {
+        "failure": "wrong return code",
+        "trace": [
+          "book 12A",
+          "book 12A"
+        ]
+      }
+    },
+    "unknown": {
+      "counts": null,
+      "contract": null,
+      "model": {
+        "failure": "wrong return code",
+        "trace": [
+          "book 99Z"
+        ]
+      }
+    },
+    "destructive_read": {
+      "counts": "two seats expected",
+      "contract": "duplicate must fail",
+      "model": {
+        "failure": "incorrect occupancy",
+        "trace": [
+          "book 12A",
+          "read"
+        ]
+      }
+    },
+    "cancel_all": {
+      "counts": "one remaining seat expected",
+      "contract": "12A must survive cancellation",
+      "model": {
+        "failure": "incorrect occupancy",
+        "trace": [
+          "book 12A",
+          "book 12B",
+          "cancel 12A"
+        ]
+      }
+    }
   }
 }
