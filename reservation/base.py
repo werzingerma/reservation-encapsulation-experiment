@@ -23,7 +23,7 @@ class Train(ABC):
             return Result.UNKNOWN_SEAT
         if self.is_reserved(seat):
             return Result.ALREADY_RESERVED
-        self._reserved.add(seat)
+        self._mark(seat)
         return Result.SUCCESS
 
     def cancel(self, seat):
@@ -31,8 +31,14 @@ class Train(ABC):
             return Result.UNKNOWN_SEAT
         if not self.is_reserved(seat):
             return Result.NOT_RESERVED
-        self._reserved.remove(seat)
+        self._release(seat)
         return Result.SUCCESS
+
+    def _mark(self, seat):
+        self._reserved.add(seat)
+
+    def _release(self, seat):
+        self._reserved.remove(seat)
 
     def _occupied(self):
         return self._reserved

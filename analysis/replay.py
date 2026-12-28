@@ -1,11 +1,11 @@
 import json
 from pathlib import Path
 
-from experiments import ownership
+from experiments import ownership, representation
 
 
 def replay():
-    return ownership.run()
+    return {**ownership.run(), "E04": representation.run()}
 
 
 if __name__ == "__main__":

@@ -157,5 +157,173 @@
         "12A"
       ]
     }
+  },
+  "E04": {
+    "A-set": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12B"
+      ]
+    },
+    "A-list": {
+      "set_contract": false,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12B"
+      ]
+    },
+    "A-map": {
+      "set_contract": false,
+      "membership": false,
+      "ticket": true,
+      "display": true,
+      "printer": false,
+      "printed_after_cancel": [
+        "12A",
+        "12B",
+        "12C"
+      ],
+      "retained": [
+        "12A",
+        "12B",
+        "12C"
+      ]
+    },
+    "B-set": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    },
+    "B-list": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    },
+    "B-map": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    },
+    "C-set": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12B"
+      ]
+    },
+    "C-list": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12B"
+      ]
+    },
+    "C-map": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12B"
+      ]
+    },
+    "D-set": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    },
+    "D-list": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    },
+    "D-map": {
+      "set_contract": true,
+      "membership": true,
+      "ticket": true,
+      "display": true,
+      "printer": true,
+      "printed_after_cancel": [
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ]
+    }
   }
 }
