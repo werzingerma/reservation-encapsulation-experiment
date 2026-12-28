@@ -1,0 +1,161 @@
+{
+  "E01": {
+    "A": {
+      "status": "completed",
+      "printed": [
+        "12A",
+        "12B"
+      ],
+      "remaining": [],
+      "resale": "SUCCESS",
+      "control_print": [
+        "12A",
+        "12B"
+      ],
+      "control_remaining": [
+        "12A",
+        "12B"
+      ]
+    },
+    "B": {
+      "status": "completed",
+      "printed": [
+        "12A",
+        "12B"
+      ],
+      "remaining": [
+        "12A",
+        "12B"
+      ],
+      "resale": "ALREADY_RESERVED",
+      "control_print": [
+        "12A",
+        "12B"
+      ],
+      "control_remaining": [
+        "12A",
+        "12B"
+      ]
+    },
+    "C": {
+      "status": "pop unavailable",
+      "printed": [],
+      "remaining": [
+        "12A",
+        "12B"
+      ],
+      "resale": "ALREADY_RESERVED",
+      "control_print": [
+        "12A",
+        "12B"
+      ],
+      "control_remaining": [
+        "12A",
+        "12B"
+      ]
+    },
+    "D": {
+      "status": "pop unavailable",
+      "printed": [],
+      "remaining": [
+        "12A",
+        "12B"
+      ],
+      "resale": "ALREADY_RESERVED",
+      "control_print": [
+        "12A",
+        "12B"
+      ],
+      "control_remaining": [
+        "12A",
+        "12B"
+      ]
+    }
+  },
+  "E02": {
+    "A": {
+      "before": [
+        "12A",
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B",
+        "12C"
+      ],
+      "fresh": [
+        "12A",
+        "12B",
+        "12C"
+      ]
+    },
+    "B": {
+      "before": [
+        "12A",
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ],
+      "fresh": [
+        "12A",
+        "12B",
+        "12C"
+      ]
+    },
+    "C": {
+      "before": [
+        "12A",
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B",
+        "12C"
+      ],
+      "fresh": [
+        "12A",
+        "12B",
+        "12C"
+      ]
+    },
+    "D": {
+      "before": [
+        "12A",
+        "12B"
+      ],
+      "retained": [
+        "12A",
+        "12B"
+      ],
+      "fresh": [
+        "12A",
+        "12B",
+        "12C"
+      ]
+    }
+  },
+  "E03": {
+    "borrowed": {
+      "after_clear": [
+        "12A"
+      ],
+      "cancel": "UNKNOWN_SEAT",
+      "book_other": "UNKNOWN_SEAT"
+    },
+    "owned": {
+      "after_clear": [
+        "12A"
+      ],
+      "cancel": "SUCCESS",
+      "book_other": "SUCCESS"
+    },
+    "mutable": {
+      "shallow": "99Z",
+      "captured": [
+        "12A"
+      ]
+    }
+  }
+}
