@@ -397,5 +397,367 @@
         ]
       }
     }
+  },
+  "bonus": {
+    "Split": {
+      "trials": [
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 2,
+          "rejected": 0,
+          "occupied": [
+            "12A"
+          ]
+        }
+      ],
+      "double_confirmations": 25
+    },
+    "Locked": {
+      "trials": [
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        },
+        {
+          "confirmed": 1,
+          "rejected": 1,
+          "occupied": [
+            "12A"
+          ]
+        }
+      ],
+      "double_confirmations": 0
+    }
   }
 }
